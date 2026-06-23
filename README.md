@@ -56,7 +56,7 @@ brew install node
 
 ```bash
 # 克隆本仓库
-git clone https://github.com/YOUR_USERNAME/nvim-config.git ~/.config/nvim
+git clone https://github.com/gongshangzheng/nvim-config.git ~/.config/nvim
 
 # 或者如果已有配置，先备份再覆盖
 bash ~/.config/nvim/setup.sh
